@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSim Features Guide</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+        .feature-box {
+            background: #f8f9ff;
+            border: 1px solid #e3e8ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .highlight {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        code {
+            background: #f1f2f6;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+        .warning {
+            background: #ffeaa7;
+            border-left: 4px solid #fdcb6e;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .tip {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 WebSim Features Guide</h1>
+        <p><strong>Welcome to WebSim!</strong> This guide explains all the powerful features available to you in plain English. Whether you're building a simple website or a complex multiplayer game, WebSim has tools to help you create amazing interactive experiences.</p>
+
+        <h2>🏪 Persistent Records - Your Built-in Database</h2>
+        <div class="feature-box">
+            <p><strong>What it is:</strong> Think of this as your app's memory system. It's like having a database that automatically saves and shares data between all users in real-time.</p>
+            
+            <h3>Key Benefits:</h3>
+            <ul>
+                <li><strong>Automatic saving:</strong> Everything is saved instantly - no setup required</li>
+                <li><strong>User tracking:</strong> Every record automatically knows who created it and when</li>
+                <li><strong>Real-time updates:</strong> When someone adds or changes data, everyone sees it immediately</li>
+                <li><strong>Easy filtering:</strong> Find exactly the data you need with simple filters</li>
+            </ul>
+
+            <h3>Perfect for:</h3>
+            <ul>
+                <li>Chat applications and messaging systems</li>
+                <li>Comments and discussion forums</li>
+                <li>User-generated content (posts, reviews, ratings)</li>
+                <li>Collaborative tools and shared workspaces</li>
+                <li>Voting and polling systems</li>
+                <li>Progress tracking and leaderboards</li>
+            </ul>
+
+            <div class="tip">
+                <strong>💡 Pro Tip:</strong> Users automatically have usernames and avatars - no need to ask them to sign up or log in!
+            </div>
+        </div>
+
+        <h2>🎮 Multiplayer Games & Real-time Interactions</h2>
+        <div class="feature-box">
+            <p><strong>What it is:</strong> Build games and interactive experiences where multiple people can participate simultaneously. Everything happens in real-time!</p>
+
+            <h3>Two Types of Game Data:</h3>
+            <ul>
+                <li><strong>Room State:</strong> Shared game world data (like where objects are placed, game settings, etc.)</li>
+                <li><strong>Player Presence:</strong> Individual player data (position, health, score, etc.)</li>
+            </ul>
+
+            <h3>Key Features:</h3>
+            <ul>
+                <li><strong>Instant synchronization:</strong> All players see changes immediately</li>
+                <li><strong>Player interaction:</strong> Players can affect each other's state (like dealing damage)</li>
+                <li><strong>Event broadcasting:</strong> Trigger effects like sounds or animations for all players</li>
+                <li><strong>Automatic user management:</strong> No need to handle logins or user accounts</li>
+            </ul>
+
+            <h3>Perfect for:</h3>
+            <ul>
+                <li>Real-time multiplayer games</li>
+                <li>Collaborative drawing or design tools</li>
+                <li>Live cursors and presence indicators</li>
+                <li>Shared virtual spaces</li>
+                <li>Interactive presentations</li>
+                <li>Live polls and quizzes</li>
+            </ul>
+        </div>
+
+        <h2>🤖 AI-Powered Features</h2>
+        <div class="feature-box">
+            <p><strong>What it is:</strong> Integrate powerful AI capabilities directly into your applications. No API keys or complex setup required!</p>
+
+            <h3>Chat & Conversations</h3>
+            <ul>
+                <li><strong>Smart chatbots:</strong> Create AI assistants that remember conversation history</li>
+                <li><strong>Custom personalities:</strong> Give your AI different roles and speaking styles</li>
+                <li><strong>Structured responses:</strong> Get AI responses in specific formats (like JSON data)</li>
+                <li><strong>Image analysis:</strong> AI can look at and describe images</li>
+            </ul>
+
+            <h3>Image Generation</h3>
+            <ul>
+                <li><strong>Create images from text:</strong> Just describe what you want</li>
+                <li><strong>Multiple sizes and ratios:</strong> Perfect for any use case</li>
+                <li><strong>Transparent backgrounds:</strong> Great for icons and graphics</li>
+                <li><strong>Consistent variations:</strong> Use seeds to get similar images</li>
+            </ul>
+
+            <h3>Text-to-Speech</h3>
+            <ul>
+                <li><strong>Multiple languages:</strong> Support for 16+ languages</li>
+                <li><strong>Male and female voices:</strong> Choose the right voice for your content</li>
+                <li><strong>Custom voices:</strong> Even use your own voice samples</li>
+            </ul>
+
+            <h3>Perfect for:</h3>
+            <ul>
+                <li>Interactive storytelling and narrative games</li>
+                <li>Educational applications with AI tutors</li>
+                <li>Creative tools for art and content generation</li>
+                <li>Accessibility features (text-to-speech)</li>
+                <li>Dynamic content creation</li>
+                <li>Personalized user experiences</li>
+            </ul>
+        </div>
+
+        <h2>📁 File Upload & Storage</h2>
+        <div class="feature-box">
+            <p><strong>What it is:</strong> Let users upload files (images, documents, etc.) and automatically get shareable web links.</p>
+
+            <h3>Key Benefits:</h3>
+            <ul>
+                <li><strong>Instant hosting:</strong> Files are immediately available via web URLs</li>
+                <li><strong>No storage limits:</strong> Upload what you need</li>
+                <li><strong>Global access:</strong> Files are accessible from anywhere</li>
+                <li><strong>Simple integration:</strong> Just one line of code to upload</li>
+            </ul>
+
+            <h3>Perfect for:</h3>
+            <ul>
+                <li>Photo sharing and galleries</li>
+                <li>Document management systems</li>
+                <li>User profile pictures</li>
+                <li>File sharing applications</li>
+                <li>Content management systems</li>
+            </ul>
+        </div>
+
+        <h2>🔗 Smart Linking & Sharing</h2>
+        <div class="feature-box">
+            <p><strong>What it is:</strong> Create shareable links that take users to specific parts of your application.</p>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li>Link directly to a specific post or comment</li>
+                <li>Share a particular game state or level</li>
+                <li>Create bookmarkable views of filtered data</li>
+                <li>Generate shareable user profiles</li>
+            </ul>
+
+            <div class="tip">
+                <strong>💡 Pro Tip:</strong> Use URL parameters like <code>?postId=123</code> to create deep links into your app!
+            </div>
+        </div>
+
+        <h2>⚡ Getting Started Tips</h2>
+        <div class="highlight">
+            <h3>For Beginners:</h3>
+            <ul>
+                <li>Start with persistent records for any app that needs to save data</li>
+                <li>Use the built-in user system - no need to create accounts</li>
+                <li>Try the AI features for dynamic, personalized content</li>
+            </ul>
+
+            <h3>For Game Developers:</h3>
+            <ul>
+                <li>Use Room State for shared game world data</li>
+                <li>Use Player Presence for individual player information</li>
+                <li>Remember: arrays don't work in game state - use objects instead</li>
+            </ul>
+
+            <h3>For Advanced Users:</h3>
+            <ul>
+                <li>Combine multiple features for rich experiences</li>
+                <li>Use React for complex real-time UIs</li>
+                <li>Create shareable links for better user experience</li>
+            </ul>
+        </div>
+
+        <div class="warning">
+            <strong>⚠️ Important Notes:</strong>
+            <ul>
+                <li>Players can only edit their own records and presence data</li>
+                <li>Room state and presence don't support arrays - use objects</li>
+                <li>Always handle loading states in your UI</li>
+                <li>Test your multiplayer features with multiple browser tabs</li>
+            </ul>
+        </div>
+
+        <h2>🎯 What You Can Build</h2>
+        <div class="feature-box">
+            <p>The combination of these features means you can create almost anything:</p>
+            <ul>
+                <li><strong>Social platforms:</strong> Forums, chat apps, social networks</li>
+                <li><strong>Games:</strong> Multiplayer games, puzzles, interactive fiction</li>
+                <li><strong>Productivity tools:</strong> Collaborative editors, project management, voting systems</li>
+                <li><strong>Creative platforms:</strong> Art galleries, music sharing, storytelling tools</li>
+                <li><strong>Educational apps:</strong> Interactive lessons, quizzes, learning management</li>
+                <li><strong>E-commerce:</strong> Marketplaces, review systems, recommendation engines</li>
+            </ul>
+        </div>
+
+        <p style="text-align: center; margin-top: 40px; font-style: italic; color: #666;">
+            Ready to start building? All these features work together seamlessly - pick what you need and start creating!
+        </p>
+    </div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
